@@ -76,9 +76,9 @@ python3 -m image81 horse.png
 
 ## More Details
 
-The practical-but-less-fun notes live in [docs/usage-notes.md](docs/usage-notes.md):
+The practical notes live in [docs/usage-notes.md](docs/usage-notes.md):
 all flags, exit codes, thresholding, dithering, transparency behavior, and the
-other little decisions hiding under the hood.
+other little stuff.
 
 ## Development
 
@@ -89,4 +89,4 @@ pytest
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+MIT - do whatever
