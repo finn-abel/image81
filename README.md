@@ -30,6 +30,19 @@ version of it. That is it.
 11111111111111111111111111118881111111118811111111111111188111111111111111
 11111111111111111111111111111111111111111111111111111111111111111111111111
 ```
+
+## Supported formats
+
+It works with anything [Pillow](https://python-pillow.org/) can openThat includes:
+- PNG
+- JPEG
+- GIF
+- BMP
+- TIFF
+- WebP
+- ICO
+- PPM / PGM
+
 ## Install
 
 ```bash

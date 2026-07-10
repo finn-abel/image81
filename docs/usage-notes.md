@@ -86,6 +86,19 @@ plain hard cutoff, quantization error is diffused to neighboring pixels, which
 simulates intermediate shades using only `1` and `8`. It tends to preserve more
 detail in gradients and photographs.
 
+## Supported Formats
+
+RGB, RGBA, grayscale, and palette images are all handled. Transparent areas are
+composited onto white first, so they read as light (`1`).
+
+Two things to note:
+
+- For animated or multi-page files (animated GIF, multi-page TIFF), only the
+  first frame is converted.
+- Format support depends on your Pillow build; the standard install covers all
+  of the above. Anything Pillow can't decode fails cleanly with
+  `image81: error: could not open image '...'` rather than a traceback.
+
 ## Transparency
 
 Images with an alpha channel, including RGBA, LA, and palette images with
